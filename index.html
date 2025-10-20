@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apropiacion</title>
+</head>
+<body>
+</body>
+<script>
+    //Ejercicio 1 – Números primos
+// Crea un programa que: muestre todos los números primos entre 1 y 50. Utiliza ciclos y
+// condicionales para verificar qué números cumplen la condición de ser primos.
+//  for (let numero=2; numero<=50; numero++){ 
+//     primo = true;
+// for(let i=2; i<numero; i++){
+//     if(numero % i === 0){
+//         primo=false;
+    
+        
+//     }
+// }
+// if(primo){
+//     console.log(numero);
+    
+// }
+//  }
+
+// ##########################################################################################################################################3
+/*Ejercicio 2 – Tabla de multiplicar personalizada
+Crea un programa que: dado un número ingresado por el usuario, muestre su tabla de
+multiplicar hasta el 12. El ciclo debe permitir repetir el proceso si el usuario desea
+consultar otra tabla.*/
+// let numero, contador, resultado, repetir;
+
+// do {
+    
+//     numero=parseInt(prompt(`ingrese un numero: `));
+// if(!isNaN(numero)){
+//     for (let i=1; i<=9; i++){
+//     resultado= numero*i;
+// if(resultado % 2===0){
+// console.log(`par ${numero} * ${i} = ${resultado}`);
+// }
+// else if(resultado % 2!=0){
+//     console.log(`impar ${numero} * ${i} = ${resultado}`);
+// }
+
+// }
+// }else{console.log(`no es un numero`)};
+// preguntar=prompt("Quieres mirar otra tabla:  si o no")
+// } while (preguntar=="si");
+// #######################################################################################################################
+/*Ejercicio 3 – Cajero automático
+Crea un programa que: simule un cajero automático. El usuario inicia con un saldo
+definido en una variable constante. Podrá retirar dinero varias veces mientras tenga
+fondos suficientes. Si intenta retirar más de lo que tiene, debe aparecer un mensaje de
+error y no permitir la transacción.*/
+
+const SALDO=1000;
+let opciones, valor_a_retirar,retiro;
+do {
+    opciones=parseInt(prompt(`BIenvenido a su cajero electronico que va a realizar
+    1-Consultar Saldo
+    2- Retirar
+    3- Finalizar transaccion`));
+switch (opciones) {
+    case 1:
+        alert(`su saldo es
+        ${SALDO}`);
+        opciones=parseInt(prompt(`Desea hacer un retiro: 
+        1- si
+        2_ no`));
+        switch (opciones) {
+            case 1:
+                valor_a_retirar=parseInt(prompt(`Ingrese cuanto va a retirar`));
+        if (SALDO>0) {
+                    retiro=SALDO-valor_a_retirar;    
+        } else {
+            alert("Saldo insuficiente")
+        }
+                break;
+        
+            default:
+                break;
+        }
+        break;
+    case 2:
+        valor_a_retirar=parseInt(prompt(`Ingrese cuanto va a retirar`));
+        if (SALDO>0) {
+                    retiro=SALDO-valor_a_retirar;    
+        } else {
+            alert("Saldo insuficiente")
+        }
+        break;
+    default:
+        break;
+}
+    
+} while (SALDO==0||opciones=="3");
+</script>
+</html>
